@@ -15,6 +15,20 @@ A strong linear baseline answers the first question any reviewer asks of a deep 
 
 ---
 
+## Pipeline
+
+```mermaid
+flowchart LR
+    A[IMDB 50K reviews] --> B[drop duplicates<br/>strip HTML]
+    B --> L[Keras Tokenizer · pad 200] --> M[Embedding 32 → LSTM 50 → sigmoid]
+    B --> T[TF-IDF 1–2 grams<br/>100K features] --> R[Logistic Regression]
+    M --> E[validation accuracy]
+    R --> E2[test accuracy · macro F1<br/>top words per class]
+    style R fill:#6a3fb5,color:#fff
+```
+
+---
+
 ## Project Structure
 
 ```
