@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" width="100%"></p>
+
 # Sentiment Analysis on IMDB Movie Reviews
 
 Classifying 50,000 IMDB movie reviews as positive or negative, with two models side by side: an LSTM trained from scratch, and a TF-IDF + logistic regression baseline.
